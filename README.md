@@ -7,3 +7,5 @@ I'm a 13-year-old full-stack web developer. I love building lightweight systems 
 - You can email me at [eidcoder28@gmail.com](mailto:eidcoder28@gmail.com).
 
 Glad you are here! 🌟
+
+[![committers.top badge](https://user-badge.committers.top/egypt/eidcoder28.svg)](https://user-badge.committers.top/egypt/eidcoder28)
